@@ -44,6 +44,11 @@ layout: default
       </section>
     {% endif %}
 
+    <section id="blog" class="home-section" aria-labelledby="blog-heading">
+      <h2 id="blog-heading">Blog</h2>
+      {% include blog_preview.liquid heading="h3" %}
+    </section>
+
     {% if site.latest_posts.enabled %}
       <section id="posts" class="home-section" aria-labelledby="posts-heading">
         <h2 id="posts-heading"><a href="{{ '/blog/' | relative_url }}">Latest writing</a></h2>
